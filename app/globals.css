@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #355A32;
+  --color-sage: #B0C171;
+  --color-cork: #C4A882;
+}
+
+body {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+.font-caveat {
+  font-family: var(--font-caveat), cursive;
+}
